@@ -2,6 +2,8 @@ A bootstrap method for estimating uncertainty of water quality trends
 
 See: [http://authors.elsevier.com/sd/article/S1364815215300220](http://authors.elsevier.com/sd/article/S1364815215300220) for more details
 
+A introduction to the EGRETci package can be seen here: [A introduction to the EGRET package can be seen here: http://usgs-r.github.io/EGRET/](http://usgs-r.github.io/EGRET/)
+
 ## Package Status
 
 |Linux| Test Coverage | USGS Status |
